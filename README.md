@@ -41,7 +41,8 @@ FormBuilder/
    ```
 
 2. **Configure environment variables:**
-   - Create `.env` in `server/` with:
+
+   Create `.env` in `server/` with:
      ```
      DB_HOST=your_db_host
      DB_USER=your_db_user
@@ -49,13 +50,13 @@ FormBuilder/
      DB_DATABASE=your_db_name
      ```
 
-3. **Install dependencies:**
+4. **Install dependencies:**
    ```
    cd client && npm install
    cd server && npm install
    ```
 
-4. **Set up MySQL tables:**
+5. **Set up MySQL tables:**
    No need, as there are functions to ensure tables exist, and they will be automatically created
 
 ### Running
