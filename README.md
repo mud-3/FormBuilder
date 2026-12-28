@@ -36,7 +36,7 @@ FormBuilder/
 ### Setup
 1. **Clone the repo:**
    ```
-   git clone https://github.com/yourusername/FormBuilder.git
+   git clone https://github.com/mud-3/FormBuilder.git
    cd FormBuilder
    ```
 
@@ -91,21 +91,3 @@ Frontend runs on `http://localhost:3000`, backend on `http://localhost:8080`.
 ### Submit and view responses
 
 ![photo](/resources/results.png)
-
----
-
-## Acknowledgements
-
-- My first Typescript project, using project-based learning to pick up this language.
-
-- Built in a focused sprint (< 1 week) to demonstrate full-stack capability.
-
-- Inspired by Google Forms, Typeform and real form builders, will continue to add more special features later.
-
-- learning how to port forward and deploy on github pages next.
-
----
-
-## Contact
-
-Luis Ng — email.luisng@gmail.com
