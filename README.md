@@ -1,6 +1,6 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.9+-blue?logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-19.2+-61DAFB?logo=react&logoColor=white)
-![Express](https://img.shields.io/badge/Express-3.9+-000000?logo=express&logoColor=white)
+![Express](https://img.shields.io/badge/Express-5.1+-000000?logo=express&logoColor=white)
 ![Node](https://img.shields.io/badge/TsNode-10.9+-339933?logo=tsnode&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
 # Easy Form Builder
